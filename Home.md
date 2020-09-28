@@ -1,1 +1,3 @@
-Welcome to the tapir wiki!
+## Links
+
+- [[Glossary]]
