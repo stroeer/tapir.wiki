@@ -1,6 +1,5 @@
 # TAPIR api specifications
 
-* [api-docs](stroeer.core.md)
-* [api-docs](stroeer.coremedia.md)
-* [api-docs](stroeer.pages.md)
-
+* [stroeer.core](api-docs/stroeer.core.md)
+* [stroeer.coremedia](api-docs/stroeer.coremedia.md)
+* [stroeer.pages](api-docs/stroeer.pages.md)
