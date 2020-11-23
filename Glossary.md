@@ -14,3 +14,10 @@
 | Bild: Quellen                          | `sources`                            |
 | Autor: Freitextfeld                    | `by_line`                            |
 | Autor: Rolle/Position                  | `role`                               |
+
+
+
+| Name           | synonyme                                           |
+|----------------|----------------------------------------------------|
+| section (page) | overview (page), channel (page), "Rubrik", Ressort |
+
