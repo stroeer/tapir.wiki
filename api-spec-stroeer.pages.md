@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This package was renamed.** `stroeer.pages` is now split into `stroeer.page.article.v1`,
+> `stroeer.page.section.v1` and `stroeer.page.stage.v1`. Read [the buf schema registry](https://buf.build/stroeer/tapir/docs/main:stroeer.core.v1)
+> for the current definitions. Kept for historical context only.
+
 # Protocol Documentation
 <a name="top"></a>
 

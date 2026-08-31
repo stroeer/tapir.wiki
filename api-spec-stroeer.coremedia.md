@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This package no longer exists.** `stroeer.coremedia` is not in the repository any more.
+> For the current packages read [the buf schema registry](https://buf.build/stroeer/tapir/docs/main:stroeer.core.v1). Kept for historical context only.
+
 # Protocol Documentation
 <a name="top"></a>
 

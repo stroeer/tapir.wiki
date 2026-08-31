@@ -1,3 +1,7 @@
+> [!WARNING]
+> Stale generated snapshot. The package still exists, but read
+> [the buf schema registry](https://buf.build/stroeer/tapir/docs/main:stroeer.core.v1) for the current definitions — it is regenerated on every tag.
+
 # Protocol Documentation
 <a name="top"></a>
 
